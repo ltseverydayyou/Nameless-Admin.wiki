@@ -1,4 +1,4 @@
-# Welcome to the Nameless-Admin wiki!
+# Welcome to the Nameless Admin wiki!
 
 **Nameless Admin** is the official continuation of the original script.
 
