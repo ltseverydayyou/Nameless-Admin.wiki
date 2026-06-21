@@ -1,4 +1,5 @@
-# Welcome to the Nameless Admin wiki!
+# Welcome to the Nameless Admin github wiki!
+I recommend going to the [New docs](https://ltseverydayyou.github.io/NA-docs/)
 
 **Nameless Admin** is the official continuation of the original script.
 
